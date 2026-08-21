@@ -402,3 +402,58 @@ Covered <specific edge cases>.
 All automated tests pass.
 ```
 ---
+
+# 7. Python File and Module Names
+
+## Structure
+
+Use lowercase `snake_case` and name the module after its main responsibility:
+
+    <resource>.py
+    <resource>_<responsibility>.py
+    <responsibility>_<resource>.py
+
+Prefer a noun or noun phrase for a module. Use verbs for the functions inside it.
+
+## Common templates
+
+    <resource>_validation.py
+    <resource>_processing.py
+    <resource>_transformation.py
+    <resource>_parsing.py
+    <resource>_loading.py
+    <resource>_generation.py
+    <resource>_service.py
+    <resource>_repository.py
+    <resource>_models.py
+    <resource>_exceptions.py
+    <resource>_config.py
+
+## Examples
+
+    input_validation.py
+    data_processing.py
+    text_transformation.py
+    request_parsing.py
+    report_generation.py
+    user_service.py
+    order_repository.py
+    domain_models.py
+    application_exceptions.py
+    logging_config.py
+
+## Choosing the responsibility word
+
+| Word | Responsibility |
+|---|---|
+| `validation` | Checks whether data satisfies requirements. |
+| `processing` | Coordinates several operations on data. |
+| `transformation` | Changes data from one form or value to another. |
+| `parsing` | Converts raw text or bytes into structured data. |
+| `loading` | Reads or retrieves data from a source. |
+| `generation` | Creates a new output or resource. |
+| `service` | Contains application or business operations. |
+| `repository` | Handles persistence and data access. |
+| `models` | Defines related data or domain models. |
+| `exceptions` | Defines related custom exceptions. |
+| `config` | Defines or loads configuration. |
